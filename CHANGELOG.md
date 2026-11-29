@@ -324,6 +324,16 @@ hand. Each product's full history is linked from its heading.
 
 ### [Cook Editor](https://github.com/cook-md/editor/blob/HEAD/CHANGELOG.md)
 
+#### 0.1.0-alpha.61 · 2026-11-27
+
+**Added**
+
+- **shopping-list:** merge free-hand lines into the generated list ([#283](https://github.com/cook-md/editor/issues/283))
+
+**Fixed**
+
+- **shopping-list:** keep free-hand lines through the plugin API ([#276](https://github.com/cook-md/editor/issues/276)) ([#277](https://github.com/cook-md/editor/issues/277))
+
 #### 0.1.0-alpha.60 · 2026-11-14
 
 **Fixed**
