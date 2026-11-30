@@ -5,6 +5,18 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.110] - 2026-11-30
+
+### Fixed
+
+- Imported recipes keep both parts of an amount like "1 cup plus 2
+  tablespoons": each part is tagged, so the shopping list and scaling are
+  right, and a part the converter left out is now caught. "1 + 1/4
+  cups" and decimal commas ("37,5 g") now scale.
+- A link to a PDF now says "This link is a file, not a web page" instead of
+  "No recipe found", and a site that blocks our importer is no longer
+  reported as a page that does not exist.
+
 ## [0.23.107] - 2026-11-26
 
 ### Added
