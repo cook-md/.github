@@ -5,6 +5,16 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.112] - 2026-12-02
+
+### Added
+
+- The gift form takes a discount code. `RECOMENDO` takes 20% off a gift
+  year of Cook Basic or Cook Pro until 31 December 2026, and
+  cook.md/gift/recomendo says what Cook is before the gift form, with the
+  code already applied.
+  
+
 ## [0.23.110] - 2026-11-30
 
 ### Fixed
