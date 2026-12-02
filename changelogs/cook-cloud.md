@@ -5,6 +5,46 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.113] - 2026-12-02
+
+### Changed
+
+- cook.md/gift/recomendo says, above the gift form, what the person
+  receiving the gift needs (a phone or a computer, no card) and which of the
+  two gifts to pick, and notes that the nutrition check matches ingredients
+  written in English.
+  
+- The CookBot allowance is described as "about 28 prompts a month" where it
+  used to say "28 conversations".
+  
+- Pages that offer the CookBot trial say it needs a card and that nothing
+  is charged until it ends.
+- The import page opens with the link field, under the heading "Import a
+  recipe".
+- The Cook Editor page is shorter: plugins and report templates are one
+  block with links to the guides.
+- On a computer the home page offers Cook Editor first and the phone app
+  second.
+  
+
+### Fixed
+
+- The Cook Editor and CookBot pages now describe what CookBot reads and
+  keeps the same way the help pages do: it can read any file in the folder
+  you have open, and conversations are kept for 90 days, then deleted. The
+  pages used to say it only saw what you shared and that conversations were
+  not stored.
+  
+- The pricing, gift, student and diet pages agree on nutrition: nutrition
+  data for reports, the API and Cook MCP comes with Cook Basic and Cook Pro;
+  nutrition targets checked by CookBot come with Cook Pro.
+- The home page and a pricing answer no longer call the mobile apps open
+  source. They are free; their source is not public.
+- Pricing no longer says Cook Pro writes the shopping list or imports from a
+  URL. Both are free.
+- On a phone, the CookBot, Cook Editor and pricing pages no longer offer a
+  download the phone can't use.
+
 ## [0.23.112] - 2026-12-02
 
 ### Added
