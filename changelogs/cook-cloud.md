@@ -5,6 +5,13 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.115] - 2026-12-02
+
+### Changed
+
+- The post on five common meal-planning mistakes opens with an illustration.
+  
+
 ## [0.23.114] - 2026-12-02
 
 ### Added
