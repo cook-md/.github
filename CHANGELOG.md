@@ -8,6 +8,22 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.114 · 2026-12-02
+
+**Added**
+
+- A second gift discount code: `BROWSER` takes 20% off a gift year of Cook
+  Basic or Cook Pro until 31 December 2026, with the code already applied
+  at cook.md/gift/thebrowser.
+- A reader who arrives from an ad that carries a gift discount code is
+  shown the offer on blog posts and in the strip above the landing pages,
+  with a link to the page where the code is applied.
+
+**Changed**
+
+- The gift pages for an offer (cook.md/gift/recomendo, cook.md/gift/thebrowser)
+  say that the year can be bought for oneself.
+
 #### 0.23.113 · 2026-12-02
 
 **Changed**
