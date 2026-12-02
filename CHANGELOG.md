@@ -6,6 +6,17 @@ hand. Each product's full history is linked from its heading.
 
 ## December 2026
 
+### [cook.md](changelogs/cook-cloud.md)
+
+#### 0.23.112 · 2026-12-02
+
+**Added**
+
+- The gift form takes a discount code. `RECOMENDO` takes 20% off a gift
+  year of Cook Basic or Cook Pro until 31 December 2026, and
+  cook.md/gift/recomendo says what Cook is before the gift form, with the
+  code already applied.
+
 ### [CookCLI](https://github.com/cooklang/cookcli/blob/HEAD/CHANGELOG.md)
 
 #### 0.42.0 · 2026-12-01
