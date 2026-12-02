@@ -4,6 +4,29 @@ What changed in every Cook app, newest first. This file is generated each day
 from the products' own changelogs by `scripts/aggregate.py`; do not edit it by
 hand. Each product's full history is linked from its heading.
 
+## December 2026
+
+### [CookCLI](https://github.com/cooklang/cookcli/blob/HEAD/CHANGELOG.md)
+
+#### 0.42.0 · 2026-12-01
+
+**Added**
+
+- range quantities scale and add up (cooklang 0.23.0, spec 0011) ([#865](https://github.com/cooklang/cookcli/issues/865))
+- **server:** tag pages, so a recipe can belong to several collections ([#795](https://github.com/cooklang/cookcli/issues/795))
+- **ui:** show folder.jpg as a folder's picture in the recipe list
+- **ui:** show folder.jpg as a folder's picture in the recipe list
+- **web:** show recipe notes in cooking mode ([#855](https://github.com/cooklang/cookcli/issues/855))
+- **web:** type, paste and edit items on the shopping list ([#860](https://github.com/cooklang/cookcli/issues/860))
+
+**Fixed**
+
+- **import:** cooklang-import 0.12.0, off the models OpenAI removes on 2027-01-14 ([#834](https://github.com/cooklang/cookcli/issues/834))
+- **shopping-list:** count a ring of nested menus once ([#811](https://github.com/cooklang/cookcli/issues/811))
+- **shopping-list:** store optional amounts exactly, as the apps do ([#870](https://github.com/cooklang/cookcli/issues/870))
+- **ui:** match a folder's picture name in any case
+- **web:** link the source name for nested and flat source metadata ([#853](https://github.com/cooklang/cookcli/issues/853)), closes [#848](https://github.com/cooklang/cookcli/issues/848)
+
 ## November 2026
 
 ### [Cook for iOS](https://github.com/cook-md/ios-app/blob/HEAD/CHANGELOG.md)
@@ -95,6 +118,7 @@ hand. Each product's full history is linked from its heading.
 - A Browser tab on Clip Recipe: browse to a recipe — including on sites you
   are signed in to — and clip it straight from the page. Select part of the
   page first to clip only that. "Browse the web" in the plus menu opens it.
+  <img src="changelog/0.14.0/clip-recipe-browser.png" alt="A recipe page open in the Browser tab of Clip Recipe, with the Clip Recipe button below it" width="300">
 - The app asks for a rating once you have added to the shopping list a few
   times: on the third addition, and once more on the fiftieth.
 
@@ -198,6 +222,7 @@ hand. Each product's full history is linked from its heading.
   that sit behind a paywall you subscribe to, and clip it from the page. Select part of the
   page first to clip only that. "Browse the web" in the + menu on My recipes opens the
   tab.
+  <img src="changelog/0.15.0/847-browser-tab.png" alt="The Browser tab on Clip Recipe showing a recipe page for lemon garlic spaghetti, with the Clip Recipe button below it" width="300">
 
 **Changed**
 
