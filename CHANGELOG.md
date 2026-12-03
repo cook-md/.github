@@ -8,6 +8,13 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.116 · 2026-12-03
+
+**Changed**
+
+- The `/for/` pages are no longer linked from the home page, `/pricing` or
+  the footer. The pages themselves are unchanged and stay in the sitemap.
+
 #### 0.23.115 · 2026-12-02
 
 **Changed**
