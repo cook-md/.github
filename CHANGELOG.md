@@ -8,6 +8,21 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.117 · 2026-12-03
+
+**Changed**
+
+- The iOS help explains where to find your recipes in the Files app (a
+  location called Cook) and what you can do with them there. It also says
+  that opening a `.cook` file from another app shows the recipe without
+  adding it, and how to import it to keep it.
+- The Android help explains how to open your recipes in a file manager or
+  any app's file picker, where they appear as Cook, and that opening a
+  `.cook` file from another app only previews it.
+- The iOS and Android help and the in-app FAQ say how step photos are
+  named in a recipe with sections. Every section counts, also one that
+  holds only notes, as in Cook Editor and CookCLI.
+
 #### 0.23.116 · 2026-12-03
 
 **Changed**
@@ -102,6 +117,21 @@ hand. Each product's full history is linked from its heading.
 - **shopping-list:** store optional amounts exactly, as the apps do ([#870](https://github.com/cooklang/cookcli/issues/870))
 - **ui:** match a folder's picture name in any case
 - **web:** link the source name for nested and flat source metadata ([#853](https://github.com/cooklang/cookcli/issues/853)), closes [#848](https://github.com/cooklang/cookcli/issues/848)
+
+### [Cook Editor](https://github.com/cook-md/editor/blob/HEAD/CHANGELOG.md)
+
+#### 0.1.0-alpha.62 · 2026-12-03
+
+**Added**
+
+- **preview:** print and export recipes and menus ([#293](https://github.com/cook-md/editor/issues/293))
+- **shopping-list:** name the recipes behind each item ([#294](https://github.com/cook-md/editor/issues/294))
+
+**Fixed**
+
+- **chat:** center the CookBot gate headline ([#291](https://github.com/cook-md/editor/issues/291))
+- **chat:** don't load remote images in AI chat replies ([#324](https://github.com/cook-md/editor/issues/324))
+- Sentry issues EDITOR-26, -15, -1E, -28 ([#325](https://github.com/cook-md/editor/issues/325))
 
 ## November 2026
 
