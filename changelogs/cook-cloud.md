@@ -5,6 +5,24 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.117] - 2026-12-03
+
+### Changed
+
+- The iOS help explains where to find your recipes in the Files app (a
+  location called Cook) and what you can do with them there. It also says
+  that opening a `.cook` file from another app shows the recipe without
+  adding it, and how to import it to keep it.
+  
+- The Android help explains how to open your recipes in a file manager or
+  any app's file picker, where they appear as Cook, and that opening a
+  `.cook` file from another app only previews it.
+  
+- The iOS and Android help and the in-app FAQ say how step photos are
+  named in a recipe with sections. Every section counts, also one that
+  holds only notes, as in Cook Editor and CookCLI.
+  
+
 ## [0.23.116] - 2026-12-03
 
 ### Changed
