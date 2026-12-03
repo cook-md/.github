@@ -5,6 +5,14 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.116] - 2026-12-03
+
+### Changed
+
+- The `/for/` pages are no longer linked from the home page, `/pricing` or
+  the footer. The pages themselves are unchanged and stay in the sitemap.
+  
+
 ## [0.23.115] - 2026-12-02
 
 ### Changed
