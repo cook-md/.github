@@ -161,6 +161,18 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.120 · 2026-12-05
+
+**Changed**
+
+- Every blog post has a hand-drawn header illustration, shown above the post
+  and beside it in the blog list. Links to a post, the blog or any other
+  cook.md page now show a picture card when shared on social media and in
+  chat apps.
+- A shared recipe's link preview is redesigned: a dark card with the recipe's
+  name, time and servings, and its first photo when the recipe has one.
+  Links shared before today get the new card too.
+
 #### 0.23.117 · 2026-12-03
 
 **Changed**
