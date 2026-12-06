@@ -161,6 +161,16 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.121 · 2026-12-06
+
+**Changed**
+
+- The Cook Editor, CookBot, home and mobile pages show real, readable
+  screenshots: a recipe and its source, the shopping list, a week's plan, a
+  report checking the plan against targets, and CookBot fixing a plan that
+  missed one. The post on saving Instagram recipes shows a caption going
+  into Cookify and the recipe that comes back.
+
 #### 0.23.120 · 2026-12-05
 
 **Changed**
