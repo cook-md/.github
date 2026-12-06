@@ -5,6 +5,16 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.121] - 2026-12-06
+
+### Changed
+
+- The Cook Editor, CookBot, home and mobile pages show real, readable
+  screenshots: a recipe and its source, the shopping list, a week's plan, a
+  report checking the plan against targets, and CookBot fixing a plan that
+  missed one. The post on saving Instagram recipes shows a caption going
+  into Cookify and the recipe that comes back.
+
 ## [0.23.120] - 2026-12-05
 
 ### Changed
