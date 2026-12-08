@@ -161,6 +161,13 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.122 · 2026-12-08
+
+**Added**
+
+- Pictures in blog posts can have a short caption underneath. The meal
+  planning mistakes post now explains each of its three pictures.
+
 #### 0.23.121 · 2026-12-06
 
 **Changed**
