@@ -5,6 +5,20 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.123] - 2026-12-09
+
+### Changed
+
+- The "page not found" and "something went wrong" pages have a new look,
+  with drawings in the style of the home page and links back to cook.md,
+  the blog and help.
+
+### Fixed
+
+- Imported recipes stay in the language they were written in. Some Dutch
+  recipes came back translated into Afrikaans, and many imported in bulk
+  (from a list of links or another app's export) came back in English.
+
 ## [0.23.122] - 2026-12-08
 
 ### Added
