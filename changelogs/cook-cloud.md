@@ -5,6 +5,36 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.124] - 2026-12-13
+
+### Changed
+
+- The Android help is rebuilt the same way, for version 0.18.0: a short page
+  for each task, with new screenshots, and a page of its own for Kitchen and
+  timers. Old links still land on the right section.
+- The Help & FAQ inside the phone apps calls the timer tab by its new name,
+  Kitchen.
+- The iPhone and iPad help is rebuilt for the redesigned app: a short page
+  for each task (adding recipes, finding them, cooking, Kitchen and timers,
+  the shopping list, meal plans, sync), each starting with steps and new
+  screenshots. Old links still land on the right section.
+- The help centre is grouped into sections: phone apps, adding recipes, on
+  a computer, learning Cooklang, and AI tools for developers.
+- The "How to add recipes" page and the Help & FAQ inside the phone apps
+  describe the apps as they are now: everything starts at the + button on
+  My recipes, photo and video imports are marked as part of Cook Basic, and
+  the pages say where to copy .cook files you already have. The FAQ gains
+  answers on sample recipes, what is free, and meal plans.
+
+### Fixed
+
+- Cookify keeps an ingredient list with a sentence or two around it (a
+  caption with a storage tip, a cookbook teaser that points to a page) as
+  a recipe of its lines, instead of failing with "No recipe found".
+- Cookify no longer removes a correct amount while tidying a recipe: butter
+  listed for the crust, the filling and the topping keeps all three amounts,
+  and an ingredient keeps its amount where the recipe first uses it.
+
 ## [0.23.123] - 2026-12-09
 
 ### Changed
