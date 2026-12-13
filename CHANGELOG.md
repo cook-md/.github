@@ -8,7 +8,7 @@ hand. Each product's full history is linked from its heading.
 
 ### [Cook for iOS](https://github.com/cook-md/ios-app/blob/HEAD/CHANGELOG.md)
 
-#### 0.17.0 · 2026-12-11
+#### 0.17.0 · 2026-12-12
 
 **Added**
 
@@ -151,6 +151,13 @@ hand. Each product's full history is linked from its heading.
 - In Kitchen, a recipe whose timer has run out is marked "Time's up" and
   comes first until you answer its card. The Undo toast and the end of the
   list stay above the card.
+- With no recipes yet, My recipes now says to tap **+** to add your first
+  recipe, or to start with the sample recipes. It used to say that recipes
+  arrive by syncing from a computer.
+- The offer at the end of onboarding now leads with the Cook Basic free trial
+  instead of Cook Pro, and names the plan: "Try Cook Basic free for 7 days",
+  with Basic's price after the trial. Cook Pro is still one tap away under
+  "Explore plans".
 
 **Fixed**
 
