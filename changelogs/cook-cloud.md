@@ -5,6 +5,15 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.125] - 2026-12-14
+
+### Added
+
+- A new guide, Plan Christmas dinner with a menu file: every dish in one
+  `.menu` file, scaled for your table, with make-ahead jobs on Christmas Eve,
+  one shopping list, and the plan on your iPhone while you cook. Next year
+  you start from this year's file.
+
 ## [0.23.124] - 2026-12-13
 
 ### Changed
