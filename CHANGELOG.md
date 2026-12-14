@@ -476,6 +476,15 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.125 · 2026-12-14
+
+**Added**
+
+- A new guide, Plan Christmas dinner with a menu file: every dish in one
+  `.menu` file, scaled for your table, with make-ahead jobs on Christmas Eve,
+  one shopping list, and the plan on your iPhone while you cook. Next year
+  you start from this year's file.
+
 #### 0.23.124 · 2026-12-13
 
 **Changed**
@@ -639,6 +648,24 @@ hand. Each product's full history is linked from its heading.
   code already applied.
 
 ### [CookCLI](https://github.com/cooklang/cookcli/blob/HEAD/CHANGELOG.md)
+
+#### 0.43.0 · 2026-12-14
+
+**Added**
+
+- **i18n:** add Arabic (ar-SA) UI locale ([#894](https://github.com/cooklang/cookcli/issues/894))
+- **i18n:** add Czech (cs-CZ) UI locale ([#893](https://github.com/cooklang/cookcli/issues/893))
+- **i18n:** add Simplified Chinese (zh-CN) UI locale ([#892](https://github.com/cooklang/cookcli/issues/892))
+- **web:** fit the recipe listing's actions on the title line ([#896](https://github.com/cooklang/cookcli/issues/896))
+
+**Fixed**
+
+- **editor:** draw language-server diagnostics when they arrive ([#886](https://github.com/cooklang/cookcli/issues/886))
+- **import:** cooklang-import 0.13.5, amounts in two units as two tags ([#881](https://github.com/cooklang/cookcli/issues/881))
+- **report:** seeded cost template prices what it can and flags the rest ([#895](https://github.com/cooklang/cookcli/issues/895))
+- **search:** ignore accents when matching ([#845](https://github.com/cooklang/cookcli/issues/845)), closes [#844](https://github.com/cooklang/cookcli/issues/844)
+- **server:** keep the cook.md sign-in state away from other sites ([#884](https://github.com/cooklang/cookcli/issues/884))
+- **web:** show number and boolean custom metadata as pills ([#839](https://github.com/cooklang/cookcli/issues/839))
 
 #### 0.42.0 · 2026-12-01
 
