@@ -476,6 +476,14 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.126 · 2026-12-16
+
+**Changed**
+
+- The privacy policy explains what the Android app does when you add your
+  shopping list to Google Tasks: what it reads, what stays on your phone, and
+  how to take the access back.
+
 #### 0.23.125 · 2026-12-14
 
 **Added**
