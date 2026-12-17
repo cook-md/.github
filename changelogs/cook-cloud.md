@@ -5,6 +5,27 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.128] - 2026-12-17
+
+### Added
+
+- History for your recipes on cook.md: open a recipe under My recipes and
+  choose History to see its earlier versions, read any of them, see what
+  changed, and restore one. The version you had stays in the history.
+
+### Fixed
+
+- Imports: a saved ingredient list with no cooking steps now gets its amounts
+  and ingredients right far more often. "350gm pork ribs", "1 medium clove
+  garlic, chopped" and "1 gallon water" reach your shopping list as pork ribs,
+  garlic and water, and "300 calories" stays off it.
+- Imports: "2 tbsp olive or avocado oil" puts one oil on your shopping list,
+  not both.
+- Imports: fewer ingredients go missing when a cooking step was saved as a
+  note.
+- Sync: a change on one device reaches your other connected devices at once.
+  It often took up to a minute.
+
 ## [0.23.126] - 2026-12-16
 
 ### Changed
