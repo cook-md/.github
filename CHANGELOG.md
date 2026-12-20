@@ -854,6 +854,13 @@ hand. Each product's full history is linked from its heading.
 
 ### [CookCLI](https://github.com/cooklang/cookcli/blob/HEAD/CHANGELOG.md)
 
+#### 0.43.1 · 2026-12-19
+
+**Fixed**
+
+- **sync:** keep photos of types an older sync client does not list ([#907](https://github.com/cooklang/cookcli/issues/907))
+- **web:** render &gt; notes in menus as notes ([#905](https://github.com/cooklang/cookcli/issues/905))
+
 #### 0.43.0 · 2026-12-14
 
 **Added**
@@ -892,6 +899,12 @@ hand. Each product's full history is linked from its heading.
 - **web:** link the source name for nested and flat source metadata ([#853](https://github.com/cooklang/cookcli/issues/853)), closes [#848](https://github.com/cooklang/cookcli/issues/848)
 
 ### [Cook Editor](https://github.com/cook-md/editor/blob/HEAD/CHANGELOG.md)
+
+#### 0.1.0-alpha.63 · 2026-12-19
+
+**Added**
+
+- **reports:** built-in nutrition report ([#340](https://github.com/cook-md/editor/issues/340))
 
 #### 0.1.0-alpha.62 · 2026-12-03
 
