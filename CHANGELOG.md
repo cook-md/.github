@@ -8,6 +8,44 @@ hand. Each product's full history is linked from its heading.
 
 ### [Cook for iOS](https://github.com/cook-md/ios-app/blob/HEAD/CHANGELOG.md)
 
+#### 0.19.0 · 2026-12-23
+
+**Added**
+
+- Cook speaks Italian, Dutch and Swedish: the app, its widgets, the share
+  sheet and the Siri phrases follow your phone's language, or the one you
+  choose for Cook in the Settings app.
+
+**Changed**
+
+- The shopping list understands more of what you type. "Parsley 2 bunches",
+  "2 cans chopped tomatoes" and "2 cucchiai di olio" are now read as a name and
+  an amount, in English, German, French, Dutch, Spanish, Italian, Portuguese
+  and Swedish. It still works offline.
+
+**Fixed**
+
+- The links at the foot of the Cook Cloud plans page go one under another when
+  they do not fit on one line, as in German, French and Russian.
+- A timer no longer vanishes a moment after it is started. It could drop
+  out of the list and show up under Recents as finished, while its alarm
+  went on counting and rang later for a timer no screen listed; this was
+  seen on the day Cook's alarms were first allowed. A timer now ends only
+  when its own time is up.
+- An alarm that is ringing shows the timer's name and "Time's up!" on the
+  Lock Screen and a bell in the Dynamic Island. Before, it could be an empty
+  black box, and an empty black gap in the Dynamic Island.
+- Opening Cook while several alarms ring stops all of them, not only the
+  first, so none is left ringing or as an empty box on the Lock Screen.
+- A running timer no longer rings twice after Cook was closed and opened
+  again: it keeps the alarm it had instead of getting a second one.
+- The first timer started after you allow Cook's alarms gets its alarm too.
+  Before, that one timer could be left without it.
+- A free trial of one day reads "Free for 1 day" on the Cook Cloud plans page,
+  in every language, and in Russian a trial of a week reads "7 дней".
+- Signing in, the countdown to sending the code again says "1 second", not
+  "1 seconds".
+
 #### 0.18.0 · 2026-12-17
 
 **Added**
@@ -652,6 +690,18 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.130 · 2026-12-23
+
+**Changed**
+
+- Importing a whole collection now gives every recipe the same checks as a
+  single import: missing ingredients and wrong amounts are caught and
+  repaired, and a recipe that is only an ingredient list is kept as its list.
+- When some recipes of a collection can't be converted, the email says how
+  many, and the download has a `failed-recipes.txt` with their names and why.
+- CookBot answers a plain nutrition question about a recipe or a meal plan
+  with one standard report, where it used to write a new one each time.
+
 #### 0.23.128 · 2026-12-17
 
 **Added**
@@ -899,6 +949,12 @@ hand. Each product's full history is linked from its heading.
 - **web:** link the source name for nested and flat source metadata ([#853](https://github.com/cooklang/cookcli/issues/853)), closes [#848](https://github.com/cooklang/cookcli/issues/848)
 
 ### [Cook Editor](https://github.com/cook-md/editor/blob/HEAD/CHANGELOG.md)
+
+#### 0.1.0-alpha.64 · 2026-12-23
+
+**Fixed**
+
+- **reports:** list foods without a weight apart from unknown ones ([#344](https://github.com/cook-md/editor/issues/344))
 
 #### 0.1.0-alpha.63 · 2026-12-19
 
