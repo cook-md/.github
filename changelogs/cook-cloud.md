@@ -5,6 +5,18 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.130] - 2026-12-23
+
+### Changed
+
+- Importing a whole collection now gives every recipe the same checks as a
+  single import: missing ingredients and wrong amounts are caught and
+  repaired, and a recipe that is only an ingredient list is kept as its list.
+- When some recipes of a collection can't be converted, the email says how
+  many, and the download has a `failed-recipes.txt` with their names and why.
+- CookBot answers a plain nutrition question about a recipe or a meal plan
+  with one standard report, where it used to write a new one each time.
+
 ## [0.23.128] - 2026-12-17
 
 ### Added
