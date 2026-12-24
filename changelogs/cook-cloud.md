@@ -5,6 +5,13 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.132] - 2026-12-24
+
+### Fixed
+
+- CookBot in Cook Editor no longer asks you to sign in again when cook.md is
+  briefly unavailable.
+
 ## [0.23.131] - 2026-12-24
 
 ### Changed
