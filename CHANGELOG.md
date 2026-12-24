@@ -711,6 +711,13 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.132 · 2026-12-24
+
+**Fixed**
+
+- CookBot in Cook Editor no longer asks you to sign in again when cook.md is
+  briefly unavailable.
+
 #### 0.23.131 · 2026-12-24
 
 **Changed**
