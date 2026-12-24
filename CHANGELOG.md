@@ -711,6 +711,19 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.131 · 2026-12-24
+
+**Changed**
+
+- After five wrong sign-in codes, the next code we email you has twelve digits
+  instead of six. Type or paste it the same way. Once you have signed in, codes
+  have six digits again.
+
+**Fixed**
+
+- CookBot in Cook Editor can now turn a recipe link or pasted recipe text into a
+  Cooklang recipe. Before, every conversion failed.
+
 #### 0.23.130 · 2026-12-23
 
 **Changed**
