@@ -374,6 +374,27 @@ hand. Each product's full history is linked from its heading.
 
 ### [Cook for Android](https://github.com/cook-md/android-app/blob/HEAD/CHANGELOG.md)
 
+#### 0.20.0 · 2026-12-23
+
+**Added**
+
+- Cook now speaks Italian, Dutch and Swedish. The app follows your phone's
+  language; on Android 13 and later you can also pick one just for Cook in
+  Settings > App language. The sample recipes and the web pages the app opens
+  stay in English.
+
+**Changed**
+
+- The shopping list understands more of what you type. "Parsley 2 bunches",
+  "2 cans chopped tomatoes" and "2 cucchiai di olio" are now read as a name and
+  an amount, in English, German, French, Dutch, Spanish, Italian, Portuguese
+  and Swedish. It still works offline.
+
+**Fixed**
+
+- The Skip button in the first questions no longer breaks over two lines in
+  German, or in other languages with larger text.
+
 #### 0.19.0 · 2026-12-18
 
 **Added**
