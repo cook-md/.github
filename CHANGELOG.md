@@ -991,6 +991,12 @@ hand. Each product's full history is linked from its heading.
 
 ### [Cook Editor](https://github.com/cook-md/editor/blob/HEAD/CHANGELOG.md)
 
+#### 0.1.0-alpha.65 · 2026-12-24
+
+**Fixed**
+
+- **cooklang-native:** cooklang 0.23 and nutrition reports that count tins ([#350](https://github.com/cook-md/editor/issues/350))
+
 #### 0.1.0-alpha.64 · 2026-12-23
 
 **Fixed**
