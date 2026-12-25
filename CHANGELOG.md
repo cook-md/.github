@@ -761,6 +761,17 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.135 · 2026-12-25
+
+**Changed**
+
+- When a recipe import fails because of a problem on our side, the page says so in plain words. It showed technical text before.
+
+**Fixed**
+
+- Recipe pack answers given without signing in no longer change the allergies and tastes saved in an account with the same email. CookBot uses such answers after the emailed link was opened.
+- The refund button on the subscription page works again. A refund that our support makes ends the subscription too.
+
 #### 0.23.134 · 2026-12-25
 
 **Changed**
