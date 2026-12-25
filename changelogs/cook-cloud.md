@@ -5,6 +5,18 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.133] - 2026-12-25
+
+### Changed
+
+- What you write to CookBot, and its answers, are now deleted from our server
+  after 3 days instead of 90. The privacy policy says so, and says what CookBot
+  gets when you ask it to sort your shopping list.
+- Recipe packs no longer bring a ready-made list of store aisles, so your
+  shopping list is not sorted for a store that is not yours. To set up your
+  own, see "Sort the aisles your way" in Help. Packs you already have stay as
+  they are.
+
 ## [0.23.132] - 2026-12-24
 
 ### Fixed
