@@ -761,6 +761,19 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.134 · 2026-12-25
+
+**Changed**
+
+- The privacy policy says how long Anthropic, which powers CookBot and checks
+  imported recipes, keeps what it receives: normally about 30 days.
+
+**Fixed**
+
+- CookBot could fail to answer when your cooking preferences were written
+  in a language with non-English letters, or had an emoji or a long dash in
+  an unlucky place. It now answers whatever they contain.
+
 #### 0.23.133 · 2026-12-25
 
 **Changed**
