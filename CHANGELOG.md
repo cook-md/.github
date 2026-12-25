@@ -8,6 +8,37 @@ hand. Each product's full history is linked from its heading.
 
 ### [Cook for iOS](https://github.com/cook-md/ios-app/blob/HEAD/CHANGELOG.md)
 
+#### 0.20.0 · 2026-12-25
+
+**Added**
+
+- Sort your shopping list into the aisles of your store with CookBot, which comes
+  with Cook Pro. Look through its suggestion, move what belongs elsewhere, and
+  save. When it finds another name for something you have, such as spring onion
+  and green onion, your list shows the two as one, unless you keep them separate.
+  <img src="changelog/0.20.0/aisle-setup.png" alt="Suggested aisles, with the line Same as Green onion under Spring onion" width="300">
+- Prefer to set your aisles up yourself? When you have none yet, the shopping
+  list says how to write them down.
+- Put an item in the right aisle straight from the shopping list: hold one that
+  is under Other and choose the aisle. Cook remembers it for next time.
+- Add to the shopping list with Siri. Say "Add to my shopping list in Cook" and
+  then what you need, such as "2 liters of milk and 3 lemons", or "Add
+  ingredients for Pancakes to my shopping list in Cook" for a whole recipe or
+  meal plan. Both are in Shortcuts too.
+
+**Changed**
+
+- Cook no longer adds a ready-made list of aisles to a recipes folder that has
+  none. If you have one, it stays as it is.
+- Clear the shopping list from the new "…" menu: Clear all.
+
+**Fixed**
+
+- Adding a recipe no longer replaces a shopping list that could not be read,
+  for example while iCloud is still downloading it.
+- A recipe whose name ends in braces, such as "Cake {gf}", no longer empties
+  the shopping list or turns into another recipe on it.
+
 #### 0.19.0 · 2026-12-23
 
 **Added**
@@ -374,6 +405,25 @@ hand. Each product's full history is linked from its heading.
 
 ### [Cook for Android](https://github.com/cook-md/android-app/blob/HEAD/CHANGELOG.md)
 
+#### 0.21.0 · 2026-12-25
+
+**Added**
+
+- Sort your shopping list into the aisles of your store with CookBot, which
+  comes with Cook Pro. Look through its suggestion, move what belongs
+  elsewhere, and accept. When it finds another name for something you have,
+  such as spring onion and green onion, your list shows the two as one, unless
+  you keep them separate.
+  <img src="changelog/0.21.0/aisle-sort.png" alt="Suggested aisles, with the line Same as green onion under Spring onion" width="300">
+- Put an item in an aisle yourself: hold it under "Other" on your shopping
+  list and pick one. This needs no plan and no connection.
+- When you have no aisles yet, the shopping list says how to write them down.
+- Add your shopping list to Google Tasks from the share menu, so it's on your
+  phone's Google Tasks widget. What's left to buy goes into a "Cook Shopping
+  List" list in aisle order, with amounts as notes. Add it again after a
+  change: new items take their place, and amounts are updated. Nothing you
+  tick in Google Tasks comes back to Cook.
+
 #### 0.20.0 · 2026-12-23
 
 **Added**
@@ -710,6 +760,18 @@ hand. Each product's full history is linked from its heading.
   you then tap play. The timer rings as it should.
 
 ### [cook.md](changelogs/cook-cloud.md)
+
+#### 0.23.133 · 2026-12-25
+
+**Changed**
+
+- What you write to CookBot, and its answers, are now deleted from our server
+  after 3 days instead of 90. The privacy policy says so, and says what CookBot
+  gets when you ask it to sort your shopping list.
+- Recipe packs no longer bring a ready-made list of store aisles, so your
+  shopping list is not sorted for a store that is not yours. To set up your
+  own, see "Sort the aisles your way" in Help. Packs you already have stay as
+  they are.
 
 #### 0.23.132 · 2026-12-24
 
