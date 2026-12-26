@@ -761,6 +761,14 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.137 · 2026-12-26
+
+**Changed**
+
+- When CookBot turns a link or a pasted text into a recipe, or searches the web,
+  it now takes a little from your monthly CookBot allowance: about a twentieth
+  of what a prompt takes for a recipe, and a fiftieth for a search.
+
 #### 0.23.135 · 2026-12-25
 
 **Changed**
