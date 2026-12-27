@@ -5,6 +5,25 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.139] - 2026-12-27
+
+### Changed
+
+- **Settings** is one place now: Account, Preferences, Subscription and API
+  keys are tabs of the same page, and the menu has one Settings item instead
+  of Subscription, Profile and Sign out. Signing out is on the Account tab.
+- Your import preferences and your diet, allergies and other food answers are
+  together under Preferences.
+- The Subscription page says what your plan includes in plain words, such as
+  "50 photo imports a month".
+
+### Fixed
+
+- The profile form no longer has an email field that looked editable but was
+  never saved. To change your address, write to us.
+- If your subscription has ended, the Subscription page offers the same plan
+  again, not only the other one.
+
 ## [0.23.138] - 2026-12-27
 
 ### Added
