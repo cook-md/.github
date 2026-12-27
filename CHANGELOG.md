@@ -761,6 +761,21 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.141 · 2026-12-27
+
+**Changed**
+
+- Import, Batch import, Kickstart, Download, Contact and the device code page
+  look like the rest of the app: the same titles, cards, fields and buttons.
+- Signed in, **Pricing** and the other public pages have a "← Your tools" link
+  back to the app, and **Download** shows the app's menu.
+
+**Fixed**
+
+- A failed or running batch import no longer shows an empty "Recipes" line.
+- The fields of the import forms have names a screen reader can read.
+- On Pricing, a long button label wraps instead of being cut off.
+
 #### 0.23.140 · 2026-12-27
 
 **Fixed**
