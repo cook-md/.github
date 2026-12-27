@@ -761,6 +761,12 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.140 · 2026-12-27
+
+**Fixed**
+
+- The help pages no longer show the cook.md logo twice when you are signed in.
+
 #### 0.23.139 · 2026-12-27
 
 **Changed**
