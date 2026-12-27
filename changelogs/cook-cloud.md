@@ -5,6 +5,12 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.140] - 2026-12-27
+
+### Fixed
+
+- The help pages no longer show the cook.md logo twice when you are signed in.
+
 ## [0.23.139] - 2026-12-27
 
 ### Changed
