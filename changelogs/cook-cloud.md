@@ -5,6 +5,31 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.138] - 2026-12-27
+
+### Added
+
+- **Conversions**: every recipe you turned into Cooklang while signed in, on
+  the web and in the apps, is now listed in one place. Open it, download the
+  `.cook` file again, or retry one that failed.
+- **Shares**: see the recipe links you made while signed in, copy them again,
+  or stop sharing. A stopped link no longer works for anyone.
+
+### Changed
+
+- The menu on cook.md has names next to its icons, and on a phone it opens
+  from the top of the page instead of taking up the left side. It is also
+  there when you read a shared recipe while signed in.
+- Shared recipes, converted recipes and My recipes now look the same, in the
+  font of the rest of the site, with servings buttons and cook mode on all
+  three.
+
+### Fixed
+
+- The link to your recent conversions on the Import page no longer sends you
+  to the home page.
+- A recipe name with an apostrophe shows correctly in the browser tab.
+
 ## [0.23.137] - 2026-12-26
 
 ### Changed
