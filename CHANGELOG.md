@@ -761,6 +761,14 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.142 · 2026-12-28
+
+**Changed**
+
+- When a site won't let us read its recipes, the phone app now tells you how
+  to import the page anyway: open it with "Browse the web" and tap "Clip
+  Recipe". The website says the same, next to the browser extension.
+
 #### 0.23.141 · 2026-12-27
 
 **Changed**
@@ -1103,6 +1111,36 @@ hand. Each product's full history is linked from its heading.
   code already applied.
 
 ### [CookCLI](https://github.com/cooklang/cookcli/blob/HEAD/CHANGELOG.md)
+
+#### 0.44.0 · 2026-12-28
+
+**Added**
+
+- **format:** read nutrition by standard from data files ([#916](https://github.com/cooklang/cookcli/issues/916))
+- **recipe:** print headings in the user's language ([#924](https://github.com/cooklang/cookcli/issues/924))
+- **web:** choose the nutrition standard ([#918](https://github.com/cooklang/cookcli/issues/918))
+- **web:** nutrition dashboard on recipe pages and cards ([#917](https://github.com/cooklang/cookcli/issues/917))
+- **web:** show list and mapping metadata as family chips ([#914](https://github.com/cooklang/cookcli/issues/914))
+- **web:** show optional ingredients at the step level ([#502](https://github.com/cooklang/cookcli/issues/502))
+
+**Fixed**
+
+- **format:** don't export an unrelated flat key as nutrition ([#933](https://github.com/cooklang/cookcli/issues/933))
+- **format:** keep cookware notes in cooklang output ([#928](https://github.com/cooklang/cookcli/issues/928))
+- **format:** print named timers as text in every output ([#931](https://github.com/cooklang/cookcli/issues/931)), closes [#930](https://github.com/cooklang/cookcli/issues/930)
+- **format:** write LaTeX that compiles for notes and fractions ([#935](https://github.com/cooklang/cookcli/issues/935))
+- **lsp:** stop reporting every timer unit as unknown ([#929](https://github.com/cooklang/cookcli/issues/929))
+- **server:** answer missing recipes and folders with 404, not 200 ([#915](https://github.com/cooklang/cookcli/issues/915))
+- **server:** keep hidden and linked-out folders off the folder pages ([#925](https://github.com/cooklang/cookcli/issues/925))
+- **server:** use a pantry created while the server is running ([#926](https://github.com/cooklang/cookcli/issues/926))
+- **shopping-list:** expand directories whose name contains a colon ([#908](https://github.com/cooklang/cookcli/issues/908))
+- **shopping-list:** infer the output format from every documented -o extension ([#912](https://github.com/cooklang/cookcli/issues/912)), closes [#909](https://github.com/cooklang/cookcli/issues/909)
+- **shopping-list:** store and expand accepted optional recipe references separately ([#867](https://github.com/cooklang/cookcli/issues/867))
+- **web:** keep recipe lines inside the day cards of a meal plan ([#920](https://github.com/cooklang/cookcli/issues/920))
+- **web:** keep the nutrition bubble open when the keyboard scrolls the page ([#944](https://github.com/cooklang/cookcli/issues/944))
+- **web:** link a recipe that fails to parse to the editor ([#923](https://github.com/cooklang/cookcli/issues/923))
+- **web:** make "Written for N servings" readable in the light theme ([#919](https://github.com/cooklang/cookcli/issues/919))
+- **web:** restore the scroll position before the first paint after a scale change ([#913](https://github.com/cooklang/cookcli/issues/913))
 
 #### 0.43.1 · 2026-12-19
 
