@@ -5,6 +5,16 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.143] - 2026-12-28
+
+### Fixed
+
+- Imports: steps like "place all the ingredients in a blender" now more often
+  name the ingredients with their amounts, so they reach your shopping list.
+- Imports: when a recipe uses butter in two parts ("4 tablespoons", then "the
+  remaining 10"), your shopping list more often has all of it.
+- Imports: "half a lemon" in a list of ingredients is saved as ½ lemon.
+
 ## [0.23.142] - 2026-12-28
 
 ### Changed
