@@ -761,6 +761,16 @@ hand. Each product's full history is linked from its heading.
 
 ### [cook.md](changelogs/cook-cloud.md)
 
+#### 0.23.143 · 2026-12-28
+
+**Fixed**
+
+- Imports: steps like "place all the ingredients in a blender" now more often
+  name the ingredients with their amounts, so they reach your shopping list.
+- Imports: when a recipe uses butter in two parts ("4 tablespoons", then "the
+  remaining 10"), your shopping list more often has all of it.
+- Imports: "half a lemon" in a list of ingredients is saved as ½ lemon.
+
 #### 0.23.142 · 2026-12-28
 
 **Changed**
@@ -1187,6 +1197,13 @@ hand. Each product's full history is linked from its heading.
 - **web:** link the source name for nested and flat source metadata ([#853](https://github.com/cooklang/cookcli/issues/853)), closes [#848](https://github.com/cooklang/cookcli/issues/848)
 
 ### [Cook Editor](https://github.com/cook-md/editor/blob/HEAD/CHANGELOG.md)
+
+#### 0.1.0-alpha.67 · 2026-12-28
+
+**Fixed**
+
+- **cooklang:** keep a pinned preview pinned when its file is clicked again ([#359](https://github.com/cook-md/editor/issues/359))
+- Sentry issues EDITOR-2H, -E, -2J, -1W, -2F ([#358](https://github.com/cook-md/editor/issues/358))
 
 #### 0.1.0-alpha.66 · 2026-12-27
 
