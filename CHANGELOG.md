@@ -1150,6 +1150,12 @@ hand. Each product's full history is linked from its heading.
 
 ### [Cook Editor](https://github.com/cook-md/editor/blob/HEAD/CHANGELOG.md)
 
+#### 0.1.0-alpha.66 · 2026-12-27
+
+**Added**
+
+- **reports:** food facts, plan recipes without servings, and links that open ([#354](https://github.com/cook-md/editor/issues/354))
+
 #### 0.1.0-alpha.65 · 2026-12-24
 
 **Fixed**
