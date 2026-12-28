@@ -5,6 +5,14 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.142] - 2026-12-28
+
+### Changed
+
+- When a site won't let us read its recipes, the phone app now tells you how
+  to import the page anyway: open it with "Browse the web" and tap "Clip
+  Recipe". The website says the same, next to the browser extension.
+
 ## [0.23.141] - 2026-12-27
 
 ### Changed
