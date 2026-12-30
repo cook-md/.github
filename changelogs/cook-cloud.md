@@ -5,6 +5,32 @@ sync), newest first. A release with nothing to say to the people who use it is
 left out. Internal engineering notes stay in the private repository; this file
 is generated from it.
 
+## [0.23.144] - 2026-12-29
+
+### Added
+
+- The iPhone and Android help pages explain how to save a copy of all your
+  recipes as one file, what is in it, and how to put recipes back.
+- The help for the iPhone and Android apps explains how to add nutrition
+  values to a recipe.
+
+### Changed
+
+- The Android app's help explains how to turn off features you don't use, and
+  how to change the amounts in a meal plan now that a plan has no scale button.
+- The iPhone app's help explains how to turn off features you don't use, and
+  how to change the amounts in a meal plan now that a plan has no scale button.
+- The apps' help says how nutrition is worked out with Cook Basic, and what is
+  sent for it.
+- The "Add your recipes" page in the phone apps has a card for batch import:
+  bring a whole collection from another recipe app, or a list of recipe links.
+
+### Fixed
+
+- Importing a recipe from an empty photo, for example one that is still
+  downloading to your phone, now tells you which photo it is instead of
+  reporting a problem on our side.
+
 ## [0.23.143] - 2026-12-28
 
 ### Fixed
